@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "movie-poster-1",
+      "description": "Scifi movie poster with a planet",
+      "imageUrl": "https://images.unsplash.com/photo-1687985826611-80b714011d0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzY2llbmNlJTIwZmljdGlvbnxlbnwwfHx8fDE3NTk1NTQwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science fiction"
+    },
+    {
+      "id": "movie-poster-2",
+      "description": "Action movie poster with an explosion",
+      "imageUrl": "https://images.unsplash.com/photo-1515634928627-2a4e0dae3ddf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhY3Rpb24lMjBtb3ZpZXxlbnwwfHx8fDE3NTk1ODUyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "action movie"
+    },
+    {
+      "id": "movie-poster-3",
+      "description": "Drama movie poster with two people",
+      "imageUrl": "https://images.unsplash.com/photo-1611889466485-4d8a6d3bd2a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkcmFtYSUyMGZpbG18ZW58MHx8fHwxNzU5NTQ1NTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drama film"
+    },
+    {
+      "id": "movie-poster-4",
+      "description": "Comedy movie poster with a funny face",
+      "imageUrl": "https://images.unsplash.com/photo-1758525862263-af89b090fb56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21lZHklMjBmaWxtfGVufDB8fHx8MTc1OTUxMTMxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "comedy film"
+    },
+    {
+      "id": "movie-poster-5",
+      "description": "Thriller movie poster with a dark figure",
+      "imageUrl": "https://images.unsplash.com/photo-1758525862250-5d1f64dc140b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aHJpbGxlciUyMG1vdmllfGVufDB8fHx8MTc1OTU5NzU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thriller movie"
+    },
+    {
+      "id": "movie-poster-6",
+      "description": "Animated movie poster with cartoon characters",
+      "imageUrl": "https://images.unsplash.com/photo-1755271849451-84c13abc011e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbmltYXRlZCUyMG1vdmllfGVufDB8fHx8MTc1OTU4NTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "animated movie"
+    },
+    {
+      "id": "movie-poster-7",
+      "description": "Fantasy movie poster with a castle",
+      "imageUrl": "https://images.unsplash.com/photo-1432958576632-8a39f6b97dc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYW50YXN5JTIwbGFuZHNjYXBlfGVufDB8fHx8MTc1OTU1NDY1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy landscape"
+    },
+    {
+      "id": "movie-poster-8",
+      "description": "Horror movie poster with a scary mask",
+      "imageUrl": "https://images.unsplash.com/photo-1722554345638-ed8bf4f0711e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxob3Jyb3IlMjBtYXNrfGVufDB8fHx8MTc1OTYwMDY3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "horror mask"
+    },
+    {
+      "id": "movie-poster-9",
+      "description": "Romance movie poster with a couple",
+      "imageUrl": "https://images.unsplash.com/photo-1513279922550-250c2129b13a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyb21hbnRpYyUyMGNvdXBsZXxlbnwwfHx8fDE3NTk1MjU5NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "romantic couple"
+    },
+    {
+      "id": "movie-poster-10",
+      "description": "Documentary movie poster about nature",
+      "imageUrl": "https://images.unsplash.com/photo-1719743441588-031b588d9def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuYXR1cmUlMjBkb2N1bWVudGFyeXxlbnwwfHx8fDE3NTk2MDIxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature documentary"
+    },
+    {
+      "id": "movie-poster-11",
+      "description": "Sci-fi movie poster with a spaceship",
+      "imageUrl": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcGFjZXNoaXB8ZW58MHx8fHwxNzU5NjA1NTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaceship"
+    },
+    {
+      "id": "movie-poster-12",
+      "description": "Western movie poster with a cowboy",
+      "imageUrl": "https://images.unsplash.com/photo-1531399395381-6603d3b9899f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y293Ym95fGVufDB8fHx8MTc1OTYwNTUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cowboy"
+    },
+    {
+      "id": "hero-image-1",
+      "description": "Wide shot of a futuristic city for a hero banner",
+      "imageUrl": "https://images.unsplash.com/photo-1535391879778-3bae11d29a24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3NTk1MTEzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "hero-image-2",
+      "description": "Wide shot of a space battle for a hero banner",
+      "imageUrl": "https://images.unsplash.com/photo-1586541498995-da732bb59d8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcGFjZSUyMGJhdHRsZXxlbnwwfHx8fDE3NTk1MzQ5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space battle"
+    },
+    {
+      "id": "hero-image-3",
+      "description": "Wide shot of a mysterious forest for a hero banner",
+      "imageUrl": "https://images.unsplash.com/photo-1623756532040-94d6d3cea0de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bXlzdGVyaW91cyUyMGZvcmVzdHxlbnwwfHx8fDE3NTk2MDU1MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mysterious forest"
+    }
+  ]
 }
