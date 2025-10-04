@@ -34,7 +34,7 @@ export function Header() {
         </Link>
         {navLinks.map((link) => (
           <Link
-            key={link.href}
+            key={`${link.href}-${link.label}`}
             href={link.href}
             className="text-muted-foreground transition-colors hover:text-foreground"
           >
@@ -59,7 +59,7 @@ export function Header() {
             </Link>
             {navLinks.map((link) => (
               <Link
-                key={link.href}
+                key={`${link.href}-${link.label}-mobile`}
                 href={link.href}
                 className="text-muted-foreground hover:text-foreground"
               >
